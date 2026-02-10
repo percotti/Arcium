@@ -3,31 +3,44 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sliding Image Puzzle</title>
+  <title>Arcium Tile Puzzle</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <h1>Arcium Logo Puzzle 🧩</h1>
-  <div id="puzzle"></div>
-  <button id="shuffle">Shuffle</button>
-  <a href="https://twitter.com/Arcium" target="_blank" class="arcium-btn">
-    Arcium X 
-    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 24 24" style="margin-left:6px;">
-      <path d="M23 2L1 22h22V2z"/>
-    </svg>
+
+  <!-- Top Right X Button -->
+  <a href="https://x.com/Arcium" target="_blank" class="x-button">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5a/X_icon_2.svg" />
+    Arcium
   </a>
-  
+
+  <!-- Instructions -->
+  <div class="instructions">
+    🧩 Use <b>Arrow Keys</b> or <b>Swipe / Drag</b> to move tiles into the empty space.
+  </div>
+
+  <!-- Puzzle Container -->
+  <div class="puzzle-container" id="puzzle"></div>
+
+  <!-- Shuffle Button -->
+  <button id="shuffle">Shuffle</button>
+
+  <!-- Win Modal -->
+  <div class="win-modal" id="winModal">
+    <div class="win-box">
+      🎉 You solved it!
+      <button onclick="location.reload()">Play Again</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
   <footer>
-    Built by 
-    <a href="https://twitter.com/percotti_1" target="_blank">
-      Percotti 
-      <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 24 24" style="margin-left:4px;">
-        <path d="M23 2L1 22h22V2z"/>
-      </svg>
+    Built by
+    <a href="https://x.com/percotti_1" target="_blank">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/5/5a/X_icon_2.svg" />
+      Percotti
     </a>
   </footer>
-  
-  
 
   <script src="game.js"></script>
 </body>
